@@ -6,7 +6,7 @@ Here's a quick guide for using Magic Circle to link characters on D&D Beyond wit
 3. Where do you want to send the rolls? If you're using [Sending Stones](https://github.com/snailington/sending-stones) or another Magic Circle compatible message log, you're done. If you're using Rumble! then click the gear in the bottom left of Magic Circle and enable the "Route to Rumble" option. If your players are using Beyond20, then they will also need to do this.
 
 ## Using ob-remote
-1. Download (ob-remote)[https://github.com/snailington/ob-remote].
+1. Download [ob-remote](https://github.com/snailington/ob-remote).
 2. Open the "ddb-example.json" file in a text editor. You will need to find your D&D Beyond user ID, auth token, and campaign game ID to fill in the fields in this file.
 2. Open up https://dndbeyond.com in a web browser.
 3. Open up your web browser's inspector and type Cobalt.User.ID to get your user ID, copy this into the userID field in the JSON.
